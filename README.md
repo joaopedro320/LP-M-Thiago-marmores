@@ -12,6 +12,7 @@ assets/css/style.css  estilos
 assets/js/tracking.js [QH4 SLOT 7] config de WhatsApp e conversões
 assets/js/main.js     animações, lightbox e eventos
 assets/img/           imagens reais (webp), logos e ícones
+assets/video/         vídeo da fábrica (serra ponte CNC), enviado pelo cliente em 04/12
 robots.txt, sitemap.xml, site.webmanifest, vercel.json
 TRACKING-QH4.md       onde colocar GTM, Pixel e demais códigos
 ```
@@ -36,7 +37,7 @@ TRACKING-QH4.md       onde colocar GTM, Pixel e demais códigos
 Headline com MARMORARIA e PERTO DE VOCÊ, Poppins + Inter (cliente não pediu fonte), fundo mesclado (pedido no briefing), vermelho e preto da logo, botão flutuante de WhatsApp, animações (entrada do hero, scroll reveal, parallax leve, lightbox), rodapé "Desenvolvido por QH4 Growth", script do IVO antes do `</body>` da index e do obrigado.
 
 ## Eventos de rastreamento (dataLayer)
-`whatsapp_click` (com `wa_local`) e `instagram_click`. O evento `thank_you_view` só dispara se a página de obrigado for usada.
+`whatsapp_click` (com `wa_local`), `instagram_click` e `video_play` (primeiro play do vídeo da fábrica). O evento `thank_you_view` só dispara se a página de obrigado for usada.
 
 ## Checklist de SEO
 - [x] title e meta description com cidade e nicho
