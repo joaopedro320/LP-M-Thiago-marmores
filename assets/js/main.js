@@ -56,6 +56,24 @@
     rv.forEach(function (el) { el.classList.add('in'); });
   }
 
+  /* ---- vídeo da fábrica: toca mudo quando aparece na tela ---- */
+  var vid = $('#estrVideo');
+  if (vid && 'IntersectionObserver' in window && !reduce) {
+    var vio = new IntersectionObserver(function (es) {
+      es.forEach(function (e) {
+        if (e.isIntersecting) { var p = vid.play(); if (p && p.catch) p.catch(function () {}); }
+        else if (!vid.paused) { vid.pause(); }
+      });
+    }, { threshold: 0.4 });
+    vio.observe(vid);
+  }
+  if (vid) {
+    vid.addEventListener('play', function once() {
+      window.qh4Track('video_play', { video: 'serra_ponte_cnc' });
+      vid.removeEventListener('play', once);
+    });
+  }
+
   /* ---- lightbox ---- */
   var lb = $('#lb'), lbImg = $('#lbImg'), lbCap = $('#lbCap');
   if (lb && typeof lb.showModal === 'function') {
